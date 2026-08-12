@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: practice-backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/practice_app
+    username: parth
+    password: parth
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+      show-sql: true
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8081/realms/practice-app
